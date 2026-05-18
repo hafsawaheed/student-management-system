@@ -95,3 +95,7 @@ This project is created for learning and practice purposes to understand:
 ```bash
 npm install
 npm run dev
+
+
+## 📌 Deployment Link of this Project
+https://student-management-system-mu-sand.vercel.app/
