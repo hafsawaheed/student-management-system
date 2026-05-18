@@ -89,6 +89,8 @@ This project is created for learning and practice purposes to understand:
 - Purpose: Learning + Academic Project  
 
 ---
+## 📌 Deployment Link of this Project
+https://student-management-system-mu-sand.vercel.app/
 
 ## 📌 How to Run This Project
 
@@ -97,5 +99,3 @@ npm install
 npm run dev
 
 
-## 📌 Deployment Link of this Project
-https://student-management-system-mu-sand.vercel.app/
